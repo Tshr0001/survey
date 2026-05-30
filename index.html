@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Your Voice, Our Market</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+        rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="app">
+  <!-- Header -->
+  <header class="hero">
+    <h1>Your Voice, Our Market</h1>
+    <p class="tagline">Help us discover what people really want to buy.</p>
+    <button id="startBtn">Start Survey</button>
+  </header>
+
+  <!-- Survey container -->
+  <main class="survey">
+    <div id="progressBar" class="bar"></div>
+    <section data-question="product-category"
+             data-options='["Toothbrush","Kitchen Utensil","Device Accessory","Laptop Accessory"]'>
+      <h2>What’s your top product category?</h2>
+      <form id="q1">
+        <label>
+          <input type="radio" name="cat" value="toothbrush" required />
+          Toothbrush
+        </label>
+        <label>
+          <input type="radio" name="cat" value="kitchen" />
+          Kitchen Utensil
+        </label>
+        <label>
+          <input type="radio" name="cat" value="device" />
+          Device Accessory
+        </label>
+        <label>
+          <input type="radio" name="cat" value="laptop" />
+          Laptop Accessory
+        </label>
+      </form>
+    </section>
+
+    <!-- Add more sections here (same pattern) -->
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
